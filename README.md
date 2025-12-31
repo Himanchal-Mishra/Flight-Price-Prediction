@@ -1,6 +1,6 @@
-# ✈️ Flight Price Prediction – Exploratory Data Analysis & Feature Engineering
+#  Flight Price Prediction – Exploratory Data Analysis & Feature Engineering
 
-## 📌 Project Overview
+##  Project Overview
 This project focuses on performing **Exploratory Data Analysis (EDA)** and **feature engineering**
 on flight pricing data to understand the factors that influence ticket prices and to prepare
 a clean, model-ready dataset for machine learning.
@@ -10,7 +10,7 @@ data-driven decisions** using EDA — closely mirroring real-world data science 
 
 ---
 
-## 🎯 Objective
+##  Objective
 - Understand the distribution and behavior of flight prices  
 - Identify key factors affecting ticket pricing  
 - Perform EDA-driven feature engineering  
@@ -18,7 +18,7 @@ data-driven decisions** using EDA — closely mirroring real-world data science 
 
 ---
 
-## 📂 Dataset Description
+##  Dataset Description
 The dataset contains information related to flight bookings, including:
 
 - **Airline** – Name of the airline  
@@ -35,7 +35,7 @@ The dataset contains information related to flight bookings, including:
 
 ---
 
-## 🔍 Exploratory Data Analysis (EDA)
+##  Exploratory Data Analysis (EDA)
 
 EDA was conducted to understand data structure, identify patterns, and guide preprocessing
 and feature engineering decisions.
@@ -49,7 +49,7 @@ and feature engineering decisions.
 
 ---
 
-## 📊 Key EDA Insights
+##  Key EDA Insights
 - Flight prices are **right-skewed** with realistic high-value outliers  
 - **Airline** and **number of stops** strongly influence ticket prices  
 - Clear **seasonality** is observed across journey months  
@@ -60,7 +60,7 @@ These insights directly informed feature engineering decisions.
 
 ---
 
-## 🛠️ Feature Engineering
+##  Feature Engineering
 
 Feature engineering was performed in an **iterative and EDA-driven manner** to preserve
 meaningful information while making the data suitable for machine learning models.
@@ -78,14 +78,14 @@ All transformations were justified based on exploratory analysis.
 
 ---
 
-## ✅ Final Dataset
+##  Final Dataset
 - Contains only **numeric, model-ready features**  
 - No missing values  
 - Suitable for regression-based machine learning models  
 
 ---
 
-## 🧠 Workflow Summary
+##  Workflow Summary
 
 ```text
 Raw Data
@@ -100,14 +100,14 @@ Final Clean Dataset
 This workflow ensures that preprocessing decisions are transparent, explainable,
 and data-driven.
 
-📁 Repository Structure
+ Repository Structure
 text
 Copy code
 ├── EDA_and_Feature_Engineering_Flight_Price_Prediction.ipynb
 ├── README.md
 └── data/
     └── flight_price_dataset.xlsx
-🚀 Future Scope
+ Future Scope
 Train and evaluate machine learning models
 
 Perform feature importance analysis
